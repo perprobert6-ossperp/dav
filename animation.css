@@ -1,0 +1,797 @@
+/* ===============================
+GLOBAL ANIMATION SETTINGS
+================================ */
+:root {
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s var(--ease),
+        transform 0.9s var(--ease);
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Faster reveal for small elements */
+.reveal-fast {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-fast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===============================
+HERO ANIMATION
+================================ */
+.hero-text span,
+.hero-text h1,
+.hero-text p,
+.hero-buttons,
+.hero-hours {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: heroFadeUp 1s var(--ease) forwards;
+}
+
+.hero-text span {
+    animation-delay: 0.1s;
+}
+
+.hero-text h1 {
+    animation-delay: 0.25s;
+}
+
+.hero-text p {
+    animation-delay: 0.45s;
+}
+
+.hero-buttons {
+    animation-delay: 0.65s;
+}
+
+.hero-hours {
+    animation-delay: 0.85s;
+}
+
+@keyframes heroFadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* ===============================
+MENU CARDS
+================================ */
+.menu-item {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s var(--ease);
+}
+
+.menu-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.menu-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Image zoom */
+.menu-item-image img {
+    transition: transform 0.6s var(--ease);
+}
+
+.menu-item:hover img {
+    transform: scale(1.08);
+}
+
+/* ===============================
+SERVICES CARDS
+================================ */
+.service-card {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.9s var(--ease);
+}
+
+.service-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.service-card:hover .service-image {
+    transform: scale(1.05);
+}
+
+/* ===============================
+TESTIMONIAL SLIDE
+================================ */
+.testimonial-content {
+    animation: fadeScale 0.8s var(--ease);
+}
+
+@keyframes fadeScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ===============================
+BUTTON MICRO-INTERACTIONS
+================================ */
+.btn,
+.btn-service,
+.button,
+.button-form,
+.button-news {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover,
+.btn-service:hover,
+.button:hover,
+.button-form:hover,
+.button-news:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+
+
+
+
+/* ========== ANIMATION CLASSES ========== */
+
+/* Fade Up Animation */
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fade In Animation */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Scale In Animation */
+.scale-in {
+    opacity: 0;
+    transform: scale(0.9);
+    animation: scaleIn 0.6s ease forwards;
+}
+
+@keyframes scaleIn {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Slide In From Left */
+.slide-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    animation: slideLeft 0.6s ease forwards;
+}
+
+@keyframes slideLeft {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Slide In From Right */
+.slide-right {
+    opacity: 0;
+    transform: translateX(30px);
+    animation: slideRight 0.6s ease forwards;
+}
+
+@keyframes slideRight {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ========== HERO ANIMATIONS ========== */
+/* ===== HERO TEXT SEQUENCE ANIMATION ===== */
+
+.hero-welcome,
+.hero-text h1,
+.hero-text p,
+.hero-buttons,
+.hero-hours {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: textFadeUp 0.8s ease-out forwards;
+}
+
+/* Animation delays */
+.hero-welcome {
+    animation-delay: 0.2s;
+}
+
+.hero-text h1 {
+    animation-delay: 0.4s;
+}
+
+.hero-text p {
+    animation-delay: 0.6s;
+}
+
+.hero-buttons {
+    animation-delay: 0.8s;
+}
+
+.hero-hours {
+    animation-delay: 1s;
+}
+
+/* Keyframes */
+@keyframes textFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== IMAGE ANIMATION ===== */
+.hero-image {
+    opacity: 0;
+    transform: scale(0.95);
+    animation: imageFade 1s ease-out 0.5s forwards;
+}
+
+@keyframes imageFade {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ===== FLOATING IMAGE ===== */
+.hero-image img {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* ===== ROTATING RING ===== */
+.plate-ring {
+    animation: rotateRing 20s linear infinite;
+}
+
+@keyframes rotateRing {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+
+
+
+/* ========== ABOUT SECTION ANIMATIONS ========== */
+
+/* About Image Hover */
+.about-images:hover .image-main img {
+    transform: scale(1.05);
+}
+
+.about-images:hover .about-badge {
+    transform: rotate(5deg) scale(1.1);
+}
+
+.about-badge {
+    transition: transform var(--transition-base);
+}
+
+/* ========== MENU ANIMATIONS ========== */
+
+/* Menu Item Hover */
+.menu-item:hover .menu-item-image img {
+    transform: scale(1.1);
+}
+
+.menu-item:hover .menu-badge {
+    transform: rotate(5deg) scale(1.1);
+}
+
+.menu-badge {
+    transition: transform var(--transition-base);
+}
+
+/* Category Button Animation */
+.category-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.category-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(124, 45, 18, 0.1);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.category-btn:hover::before {
+    width: 200px;
+    height: 200px;
+}
+
+/* ========== GALLERY ANIMATIONS ========== */
+
+/* Gallery Item Hover */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(124, 45, 18, 0.2), transparent);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.gallery-item:hover::before {
+    opacity: 1;
+}
+
+/* Gallery Overlay Animation */
+.gallery-overlay {
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-content {
+    transform: translateY(20px);
+    transition: transform var(--transition-base);
+}
+
+.gallery-item:hover .gallery-content {
+    transform: translateY(0);
+}
+
+/* ========== FORM ANIMATIONS ========== */
+
+/* Input Focus Animation */
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--color-gold);
+    transform: scaleX(0);
+    transition: transform var(--transition-base);
+}
+
+.input-wrapper:focus-within::after {
+    transform: scaleX(1);
+}
+
+/* Button Hover Animation */
+.btn-primary {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-primary:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* ========== TESTIMONIAL SLIDER ANIMATIONS ========== */
+
+/* Testimonial Slide Animation */
+.testimonial-slide {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all var(--transition-slow);
+}
+
+.testimonial-slide.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.testimonial-slide.leaving {
+    opacity: 0;
+    transform: translateX(-100px);
+}
+
+/* ========== SCROLL REVEAL ANIMATIONS ========== */
+
+/* Section Reveal */
+.section-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.section-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger Children */
+.stagger-children>* {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+}
+
+.stagger-children.visible>* {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stagger-children.visible>*:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.stagger-children.visible>*:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.stagger-children.visible>*:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.stagger-children.visible>*:nth-child(4) {
+    transition-delay: 0.4s;
+}
+
+.stagger-children.visible>*:nth-child(5) {
+    transition-delay: 0.5s;
+}
+
+/* ========== COUNTER ANIMATION ========== */
+.counter-animate {
+    animation: countUp 2s ease-out forwards;
+}
+
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== MENU ANIMATIONS ========== */
+
+/* Mobile Menu Animation */
+.nav-menu {
+    transition: all var(--transition-base);
+}
+
+.nav-menu.active {
+    animation: slideDown 0.3s ease forwards;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hamburger Animation */
+.menu-toggle.active .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.menu-toggle.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* ========== MODAL ANIMATIONS ========== */
+.modal-content {
+    animation: modalSlideUp 0.3s ease forwards;
+}
+
+@keyframes modalSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== LIGHTBOX ANIMATIONS ========== */
+.lightbox-content {
+    animation: lightboxZoom 0.3s ease forwards;
+}
+
+@keyframes lightboxZoom {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ========== PARALLAX EFFECT ========== */
+.parallax {
+    transition: transform 0.1s ease-out;
+}
+
+/* ========== HOVER LIFT EFFECT ========== */
+.hover-lift {
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+/* ========== PULSE ANIMATION ========== */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 20px rgba(212, 175, 55, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+    }
+}
+
+/* ========== BOUNCE ANIMATION ========== */
+.bounce {
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-10px);
+    }
+
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* ========== SHIMMER EFFECT ========== */
+.shimmer {
+    position: relative;
+    overflow: hidden;
+}
+
+.shimmer::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(to right,
+            transparent 20%,
+            rgba(255, 255, 255, 0.3) 50%,
+            transparent 80%);
+    transform: rotate(30deg);
+    animation: shimmerSlide 3s infinite;
+}
+
+@keyframes shimmerSlide {
+    0% {
+        transform: translateX(-100%) rotate(30deg);
+    }
+
+    100% {
+        transform: translateX(100%) rotate(30deg);
+    }
+}
+
+/* ========== PAGE LOAD ANIMATION ========== */
+.page-load {
+    animation: pageLoadIn 0.8s ease forwards;
+}
+
+@keyframes pageLoadIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== FADE IN ON SCROLL ========== */
+.fade-in-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.fade-in-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========== ROTATE CONTINUOUSLY ========== */
+.rotate-continuous {
+    animation: rotateContinuous 20s linear infinite;
+}
+
+@keyframes rotateContinuous {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ========== BREATHING EFFECT ========== */
+.breathing {
+    animation: breathing 3s ease-in-out infinite;
+}
+
+@keyframes breathing {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+
+}

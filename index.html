@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Éclat Bistro | Modern Fine Dining Experience</title>
+    <meta name="description"
+        content="Experience modern fine dining at Éclat Bistro. Seasonal ingredients, innovative cuisine, and exceptional service in an elegant setting.">
+    <meta name="keywords"
+        content="fine dining, restaurant, modern cuisine, seasonal ingredients, chef's table, wine pairing">
+    <meta name="author" content="Éclat Bistro">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Éclat Bistro | Modern Fine Dining Experience">
+    <meta property="og:description"
+        content="Experience modern fine dining at Éclat Bistro. Seasonal ingredients, innovative cuisine, and exceptional service.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+
+    <!-- Favicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animation.css">
+
+    <!-- Preload Critical Assets -->
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        as="style">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo" aria-label="Éclat Bistro Home">
+                <span class="logo-icon">F</span>
+                <span class="logo-text">Foodie</span>
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <!-- DROPDOWN START -->
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Menu</a>
+                    <div class="dropdown-menu">
+                        <a href="#">Main Dishes</a>
+                        <a href="#">Drinks</a>
+                        <a href="#">Service</a>
+                        <a href="#">Special Offer</a>
+                    </div>
+                </div>
+                <!-- DROPDOWN END -->
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#reservation" class="nav-link">Reservations</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#reservation" class="btn btn-primary">Book a Table</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+    <section class="hero" id="home">
+        <div class="hero-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="hero-text">
+                <span class="hero-welcome">Welcome to</span>
+
+                <h1>
+                    Foodie Restaurant <br />
+                    and Enjoy <span class="highlight">the Food</span>
+                </h1>
+
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Vestibulum convallis ante eget turpis vehicula.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">Reserve a Table</a>
+                    <a href="#" class="btn btn-outline">Online Order</a>
+                </div>
+
+                <div class="hero-hours">
+                    🕒 Open: 8:30am – 11:00pm
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="hero-image">
+                <div class="plate-ring"></div>
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Food Plate">
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">Where Tradition Meets Innovation</h2>
+                    <p class="about-description">
+                        Founded in 2010 by Chef Alexandre Moreau, Éclat Bistro represents a harmonious blend of classic
+                        French techniques and modern culinary innovation. Our philosophy centers on sourcing the finest
+                        seasonal ingredients from local artisans and global purveyors.
+                    </p>
+                    <p>
+                        Each dish tells a story—of the land, the sea, and the passionate hands that bring it to your
+                        table. We believe that exceptional dining is not just about food, but about creating memorable
+                        experiences that linger long after the last bite.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number" data-count="14">14+</div>
+                            <div class="stat-label">Years of Excellence</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="1200">1,200+</div>
+                            <div class="stat-label">Wine Selections</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="98">98%</div>
+                            <div class="stat-label">Guest Satisfaction</div>
+                        </div>
+                    </div>
+
+                    <a href="#reservations" class="btn btn-primary">
+                        <span>Meet Our Chef</span>
+                        <i class="fas fa-arrow-right btn-arrow"></i>
+                    </a>
+                </div>
+
+                <div class="about-images">
+                    <div class="image-main">
+                        <img src="./images/eiliv-aceron-ZuIDLSz3XLg-unsplash.jpg" alt="Chef preparing gourmet dish"
+                            loading="lazy">
+                    </div>
+                    <div class="image-secondary">
+                        <img src="./images/kobby-mendez-idTwDKt2j2o-unsplash.jpg" alt="Beautifully plated dessert"
+                            loading="lazy">
+                    </div>
+                    <div class="about-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Michelin Star 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Culinary Artistry</span>
+                <h2 class="section-title">Seasonal Menu</h2>
+                <p class="section-description">
+                    Our menu changes with the seasons to showcase ingredients at their peak. Each dish is crafted with
+                    precision and passion.
+                </p>
+            </div>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="starters">Starters</button>
+                <button class="category-btn" data-category="mains">Main Courses</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+                <button class="category-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Starters -->
+                <div class="menu-item" data-category="starters">
+                    <div class="menu-item-image">
+                        <img src="./images/sahal-hameed-Nq9KlQTTEbQ-unsplash.jpg" alt="Tuna Tartare with Avocado"
+                            loading="lazy">
+                        <span class="menu-badge">Chef's Signature</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Yellowfin Tuna Tartare</h3>
+                            <span class="menu-price">$24</span>
+                        </div>
+                        <p class="menu-description">
+                            Fresh yellowfin tuna, avocado, cucumber, yuzu kosho, crispy shallots, served with sesame
+                            crackers.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Gluten Free</span>
+                            <span class="tag">Spicy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="starters">
+                    <div class="menu-item-image">
+                        <img src="./images/kobby-mendez-q54Oxq44MZs-unsplash.jpg" alt="Burrata with Heirloom Tomatoes"
+                            loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Burrata & Heirloom Tomatoes</h3>
+                            <span class="menu-price">$22</span>
+                        </div>
+                        <p class="menu-description">
+                            Creamy burrata, heritage tomatoes, basil oil, aged balsamic reduction, sourdough crostini.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Vegetarian</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="./images/dani-ZLqxSzvVr7I-unsplash.jpg" alt="Wagyu Beef Tenderloin" loading="lazy">
+                        <span class="menu-badge">Most Popular</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Australian Wagyu Tenderloin</h3>
+                            <span class="menu-price">$68</span>
+                        </div>
+                        <p class="menu-description">
+                            8oz grass-fed wagyu, truffle mashed potatoes, glazed baby vegetables, red wine reduction.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Signature</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="./images/kobby-mendez-idTwDKt2j2o-unsplash.jpg" alt="Atlantic Halibut" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Atlantic Halibut</h3>
+                            <span class="menu-price">$42</span>
+                        </div>
+                        <p class="menu-description">
+                            Pan-seared halibut, saffron fennel puree, confit tomatoes, lemon beurre blanc, micro herbs.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Seasonal</span>
+                            <span class="tag">Gluten Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="./images/food-935391_1280.jpg" alt="Chocolate Soufflé" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Grand Marnier Soufflé</h3>
+                            <span class="menu-price">$18</span>
+                        </div>
+                        <p class="menu-description">
+                            Light chocolate soufflé with Grand Marnier, served warm with vanilla bean ice cream.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Must Order Ahead</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="./images/eiliv-aceron-ZuIDLSz3XLg-unsplash.jpg" alt="Berry Pavlova" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Seasonal Berry Pavlova</h3>
+                            <span class="menu-price">$16</span>
+                        </div>
+                        <p class="menu-description">
+                            Crisp meringue, Chantilly cream, mixed berries, raspberry coulis, mint.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Vegetarian</span>
+                            <span class="tag">Seasonal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Craft Cocktail" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Éclat Signature Martini</h3>
+                            <span class="menu-price">$18</span>
+                        </div>
+                        <p class="menu-description">
+                            Grey Goose vodka, Lillet Blanc, orange bitters, expressed lemon peel.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Signature</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            alt="Wine Selection" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Sommelier's Wine Pairing</h3>
+                            <span class="menu-price">$65</span>
+                        </div>
+                        <p class="menu-description">
+                            Curated selection of 4 wines paired with your tasting menu.
+                        </p>
+                        <div class="menu-tags">
+                            <span class="tag">Pairing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta">
+                <a href="#" class="btn btn-outline">
+                    <span>View Full Menu</span>
+                    <i class="fas fa-arrow-right btn-arrow"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!--Offer--->
+    <!--Special offers-->
+    <section class="offers">
+        <h2 class="offers-title">Special offers</h2>
+
+        <div class="offers-slider">
+            <div class="offer-slide active">
+                <div class="offer-image">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200" alt="Burger">
+                </div>
+                <div class="offer-content">
+                    <h3>Free Burger</h3>
+                    <p class="subtitle">Get free burger from orders higher than $40</p>
+                    <ul>
+                        <li>Only on Tuesdays</li>
+                        <li>Order higher than $40</li>
+                        <li>Unless one burger ordered</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="offer-slide">
+                <div class="offer-image">
+                    <img src="./images/sahal-hameed-Nq9KlQTTEbQ-unsplash.jpg" alt="Pizza">
+                </div>
+                <div class="offer-content">
+                    <h3>Pizza Night</h3>
+                    <p class="subtitle">2 Large pizzas for the price of 1</p>
+                    <ul>
+                        <li>Every Friday</li>
+                        <li>Dine-in only</li>
+                        <li>Limited time offer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="offer-slide">
+            <div class="offer-image">
+                <img src="./images/Vodka-Spritzer-0004.jpg" alt="Pizza">
+            </div>
+            <div class="offer-content">
+                <h3>Vodka-Spritzer Night</h3>
+                <p class="subtitle">2 Large pizzas for the price of 1</p>
+                <ul>
+                    <li>Every Friday</li>
+                    <li>Dine-in only</li>
+                    <li>Limited time offer</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+
+    <!-- Gallery Section -->
+    <div class="gallery-container">
+        <div class="gallery-header">
+            <h1 class="restaurant-name">Our Gallery</h1>
+            <div class="gallery-subtitle">Visual Experience</div>
+        </div>
+
+        <div class="image-grid">
+            <!-- Item A -->
+            <div class="grid-item item-a">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                    alt="Gourmet Dish">
+                <div class="image-label">Signature Dish</div>
+            </div>
+
+            <!-- Item B -->
+            <div class="grid-item item-b">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                    alt="Restaurant Interior">
+                <div class="image-label">Main Dining Room</div>
+            </div>
+
+            <!-- Item C -->
+            <div class="grid-item item-c">
+                <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                    alt="Cocktails">
+                <div class="image-label">Craft Cocktails</div>
+            </div>
+
+            <!-- Item D -->
+            <div class="grid-item item-d">
+                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                    alt="Wine Cellar">
+                <div class="image-label">Wine Selection</div>
+            </div>
+
+            <!-- Item E -->
+            <div class="grid-item item-e">
+                <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                    alt="Outdoor Seating">
+                <div class="image-label">Courtyard Dining</div>
+            </div>
+        </div>
+
+        <div class="gallery-footer">
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-tripadvisor"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fas fa-map-marker-alt"></i>
+                </a>
+            </div>
+            <div class="footer-text">
+                A visual journey through culinary excellence
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Services Intro -->
+    <section class="services-intro" id="services">
+        <div class="container">
+            <h2 class="txt">Our Services</h2>
+            <p>Over the course of our restaurant’s existence, we’ve been trying to offer our customers as many
+                additional services as possible. Our banquets & catering services are an example of that!</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <div class="container">
+        <div class="services-grid">
+            <!-- Banquets Service -->
+            <div class="service-card">
+                <div class="service-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <h3>Banquets & Events</h3>
+                    <p>We cater any types of events. Starting with weddings, baby showers, bachelor parties, birthdays
+                        and finishing with anniversaries. Our team works with you to create a customized menu and
+                        experience that perfectly matches your celebration.</p>
+                    <a href="#" class="btn-service">Inquire About Banquets</a>
+                </div>
+            </div>
+
+            <!-- Waiter Rental Service -->
+            <div class="service-card">
+                <div class="service-image"
+                    style="background-image: url('./images/pexels-guilhermealmeida-1858175.jpg');">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Waiter Rental</h3>
+                    <p>If you want to rent out one of our seasoned and skillful waiters for your event or a gala dinner,
+                        we'll be more than glad to do that! Our professional staff will ensure impeccable service that
+                        elevates your dining experience.</p>
+                    <a href="#" class="btn-service">Request Staff Services</a>
+                </div>
+            </div>
+
+            <!-- Business Catering Service -->
+            <div class="service-card">
+                <div class="service-image"
+                    style="background-image: url('./images/volkan-buyukvardar-1H30uRC1plc-unsplash.jpg');">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Business Catering</h3>
+                    <p>Vincenzo offers a business catering service that will keep even the most demanding companies
+                        well-fed, well serviced and satisfied! From corporate lunches to executive dinners, we deliver
+                        quality food and professional presentation.</p>
+                    <a href="#" class="btn-service">Arrange Corporate Catering</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <section class="reservation-section" id="reservation">
+
+        <!-- LEFT IMAGE -->
+        <div class="reservation-image">
+            <div class="image-overlay">
+                <p class="contact">Phone: +356 7718 3627</p>
+                <p class="contact">Address: 1 Trio L-Abate Rigord, Ta' Xbiex</p>
+                <a href="#" class="map-link">Show on Google Maps</a>
+            </div>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="reservation-form">
+            <span class="subtitle">MAKE A RESERVATION</span>
+            <h1>Reserve a Table</h1>
+
+            <form id="reservationForm">
+
+                <div class="form-row">
+                    <input type="number" placeholder="Adults" required>
+                    <input type="number" placeholder="Children">
+                </div>
+
+                <div class="form-row">
+                    <input type="date" required>
+                    <input type="time" required>
+                </div>
+
+                <input type="text" placeholder="Area (Indoor / Outdoor)">
+                <textarea placeholder="Leave a comment or special request"></textarea>
+
+                <button type="submit" class="button-form">Confirm Reservation</button>
+
+                <p class="success-message" id="successMsg">
+                    ✅ Reservation request sent successfully!
+                </p>
+
+            </form>
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Guest Reviews</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-description">
+                    Experience the Éclat difference through the eyes of our valued guests.
+                </p>
+            </div>
+
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h3>"An Unforgettable Experience"</h3>
+                            <p class="testimonial-text">
+                                "From the moment we walked in, everything was perfect. The service was impeccable, and
+                                the tasting menu was a journey through flavors I never knew existed. The wine pairing
+                                was expertly curated. This is fine dining at its absolute best."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar"><img src="./images/pexels-alipazani-2787341.jpg" alt=""
+                                        srcset="" class="author-img"></div>
+                                <div>
+                                    <strong>Michael Foster</strong>
+                                    <span>Food Critic, Epicure Magazine</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h3>"Exceptional in Every Way"</h3>
+                            <p class="testimonial-text">
+                                "We celebrated our anniversary at Éclat, and it was magical. The attention to detail,
+                                from the personalized menu to the sommelier's recommendations, made us feel truly
+                                special. The halibut dish was the best seafood I've ever had. We'll be back for sure."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar"><img src="./images/pexels-alipazani-2787341.jpg" alt=""
+                                        srcset="" class="author-img"></div>
+                                <div>
+                                    <strong>Sarah Johnson</strong>
+                                    <span>Regular Guest</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h3>"Culinary Perfection"</h3>
+                            <p class="testimonial-text">
+                                "As a chef myself, I'm rarely impressed when dining out. Éclat changed that. The
+                                technical execution, flavor combinations, and presentation were flawless. The wagyu
+                                tenderloin was cooked to absolute perfection. This restaurant deserves every accolade."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar"><img src="./images/pexels-alipazani-2787341.jpg" alt=""
+                                        srcset="" class="author-img"></div>
+                                <div>
+                                    <strong>David Chen</strong>
+                                    <span>Executive Chef</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button class="testimonial-prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-dots">
+                        <button class="dot active" aria-label="Go to testimonial 1"></button>
+                        <button class="dot" aria-label="Go to testimonial 2"></button>
+                        <button class="dot" aria-label="Go to testimonial 3"></button>
+                    </div>
+                    <button class="testimonial-next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--contact-section-header-->
+    <div class="contact-section-header">
+        <h1>Contact Us</h1>
+    </div>
+
+    <!-- Contact & Location -->
+    <section class="contact-section" id="contact">
+        <!-- LEFT -->
+        <div class="contact-form">
+            <h1>Send Message</h1>
+            <p>Above goblet lupin fawkes than. Galleons baubles diddykins easy betrayal good.</p>
+            <form id="contactForm">
+                <div class="form-grid">
+                    <input type="text" placeholder="FIRST NAME *" required>
+                    <input type="text" placeholder="LAST NAME *" required>
+                    <input type="tel" placeholder="TELEPHONE">
+                    <input type="email" placeholder="YOUR EMAIL *" required>
+                    <textarea placeholder="YOUR QUERY *" required></textarea>
+                </div>
+                <button type="submit" class="button">SEND NOW</button>
+            </form>
+        </div>
+        <!-- RIGHT -->
+        <div class="contact-info">
+            <h2>Visit Us</h2>
+            <p>Mon – Fri : 10am – 11pm EST</p>
+            <p>Sat : 9am – 12pm EST</p>
+            <p>Sun : 9am – 10pm EST</p>
+            <div class="info-item"> Richmond Hill, Ontario CA</div>
+            <div class="info-item">✉ info@example.com</div>
+            <div class="info-item">☎ (888) 123-4567</div>
+            <div class="socials">
+                <i> </i>
+                <i> </i>
+                <i> </i>
+                <i> </i>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="footer-newsletter">
+            <h2>Subscribe to our newsletter</h2>
+            <p>To stay up to date on all the latest news and offers from us</p>
+
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required />
+                <button type="submit" class="button-news">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="footer-info">
+            <div class="info-box">
+                <h4>Contact us</h4>
+                <p>Email : info@wokculture.com.au</p>
+                <p>Phone : 02 9756 0388</p>
+            </div>
+
+            <div class="info-box">
+                <h4>Foodie Restaurant Address</h4>
+                <p>Unit 11/6-8 Allen Place,</p>
+                <p>Wetherill Park NSW 2164</p>
+            </div>
+
+            <div class="info-box">
+                <h4>Restaurant Opening Times</h4>
+                <p>Monday - Friday</p>
+                <p>10am - 4pm</p>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <div>
+                <h4>Product Categories</h4>
+                <ul>
+                    <li>High Pressure Burners</li>
+                    <li>Low Pressure Burners</li>
+                    <li>Accessories</li>
+                    <li>Bench Burner Set</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Resources</h4>
+                <ul>
+                    <li>Warranty Policy</li>
+                    <li>Shipping & Returns</li>
+                    <li>Privacy Policy</li>
+                    <li>Blogs</li>
+                    <li>Sitemap</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Follow us on</h4>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Instagram</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Accepted payments</h4>
+                <div class="payments">
+                    <span>VISA</span>
+                    <span>Mastercard</span>
+                    <span>AMEX</span>
+                    <span>PayPal</span>
+                </div>
+                <br>
+                <div class="payments">
+                    <span>VISA</span>
+                    <span>Mastercard</span>
+                    <span>AMEX</span>
+                    <span>PayPal</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="txt-bottom">© 2023 Wok Culture</p>
+            <p class="txt-bottom">Foodie Restaurant Design By David Peprah</p>
+        </div>
+    </footer>
+
+
+
+    <script>
+        const slides = document.querySelectorAll('.offer-slide');
+        const dots = document.querySelectorAll('.dot');
+        let current = 0;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+
+            slides[index].classList.add('active');
+            dots[index].classList.add('active');
+        }
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                current = index;
+                showSlide(current);
+            });
+        });
+
+        // Auto slide
+        setInterval(() => {
+            current = (current + 1) % slides.length;
+            showSlide(current);
+        }, 6000);
+    </script>
+
+    <!-- JavaScript -->
+    <script src="javascript/main.js" defer></script>
+    <script src="javascript/animation.js" defer></script>
+</body>
+
+</html>
